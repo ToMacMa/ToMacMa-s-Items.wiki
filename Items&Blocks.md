@@ -10,6 +10,6 @@ Includes most items and blocks:
 * ## Other items
     * ### Dusts
         * Green dust: obtained by using a hammer, green and yellow dye in a crafting table
-        * Coal dust: obtained either by using a macerator with coal or coal with a hammer in a crafting table, is a fuel that can fuel a furnace for 1800 ticks/9 seconds
+        * Coal dust: obtained either by using a macerator with coal or coal with a hammer in a crafting table, is a fuel that can fuel a furnace for 1800 ticks/9 items
         * Iron dust: obtained either by using a macerator with iron or iron with a hammer in a crafting table
         * Ender pearl dust: obtained either by using a macerator with an ender pearl or an ender pearl with a hammer in a crafting table
