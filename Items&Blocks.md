@@ -7,7 +7,7 @@ Includes most items and blocks:
     * Steel ingot: obtained by smelting steel dust
     * Steel dust: obtained by using a hammer, one coal dust and 3 iron dust in a crafting table
     * Steel coin: obtained by uing 4 steel ingots and one iron nugget in a crafting table
-* ### Other items
+* ## Other items
     * ### Dusts
         * Green dust: obtained by using a hammer, green and yellow dye in a crafting table
         * Coal dust: obtained either by using a macerator with coal or coal with a hammer in a crafting table, is a fuel that can fuel a furnace for 1800 ticks/9 seconds
