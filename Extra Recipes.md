@@ -1,1 +1,0 @@
-## Crafting table recipes
