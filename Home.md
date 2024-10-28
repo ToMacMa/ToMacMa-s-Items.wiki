@@ -1,6 +1,6 @@
 ## ToMacMa's Items wiki
 
-### For multiblocks see this page: [Multiblocks](https://github.com/ToMacMa/ToMacMa-s-Items/wiki/Multiblocks#basic-energy-reactor)
+For multiblocks see this page: [Multiblocks](https://github.com/ToMacMa/ToMacMa-s-Items/wiki/Multiblocks#basic-energy-reactor)
 
 
 
